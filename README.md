@@ -11,4 +11,4 @@ Dr. André Kruel · CRM-RS 23627 · RQE 14323 · [proregen.com.br](https://prore
 
 Material educativo. Não substitui a consulta médica.
 
-Prévia com noindex até aprovação do André.
+Indexação liberada pelo André em 27/11/2026 (19h15).
